@@ -1,0 +1,17 @@
+
+=====================================================
+[FILE] test_doc.txt
+[METHOD] plain_email (محاكاة قناة التسريب)
+[TIMESTAMP] Sat Oct  4 11:33:57 2025
+-----------------------------------------------------
+[ORIGINAL_SIZE] 107 bytes
+[ENCRYPTED_SIZE] 511 bytes
+[DECRYPTION_TEST] نجح
+
+[ENCRYPTED_DATA_SNIPPET (Base64)]
+Ri0G1FknyzRzQaV6oDRJCajh2hBJwy8gHFM1pLxMBmQ6lSBmOa01ZUmc02KveLin3Z5WZMMwHuV7
+2HHRy/T0Uuu4qMqWV/UkiISbUNP6QdfmlXRnsMNYfBsj6l2Tx5rN5EnmmvBbI2odSBO9hgkJ2D8O
+I1gB9FO92ngV8oy/tY4w8Q+ncxNLZj4GB5xCIhknInOZlz...
+
+[NOTE] تمت معالجة هذا الملف في بيئة آمنة ولم يتم تسريبه خارجياً.
+=====================================================
